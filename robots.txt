@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brianallengit.github.io/me-deben-mi-sueldo-az/sitemap.xml

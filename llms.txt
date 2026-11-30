@@ -1,0 +1,27 @@
+# Me deben mi sueldo · Arizona (I was not paid)
+
+> A free, ad-free, zero-tracking one-page guide in Spanish and English for workers in Arizona who were not paid. It lists what to gather before filing (from the U.S. Department of Labor), where to file (Arizona Industrial Commission Labor Department, and the federal Wage and Hour Division), what Arizona statutes say about the wage claim cap and deadline, when wages are due, and free legal help. It is general information, not legal advice. Checked on 2026-11-29.
+
+## What it is
+- A.R.S. 23-356: a written wage claim with the Industrial Commission labor department, if unpaid wages do not exceed $12,000 and the claim is filed within one year of accrual (quoted from azleg.gov).
+- A.R.S. 23-353: wages due within seven working days or the end of the next regular pay period when discharged; by the regular payday when the employee quits.
+- A.R.S. 23-355: civil action, treble the unpaid wages.
+- A.R.S. 23-364: retaliation is prohibited for claims under the minimum wage and earned paid sick time article.
+- U.S. DOL Wage and Hour Division: call 1-866-487-9243, services free and confidential whether or not documented (DOL Spanish page). Phoenix district office 602-514-7100.
+- AZLawHelp.org: free or reduced fee legal help for those who qualify, 866-637-5341.
+- Not on the page on purpose: the Industrial Commission phone number, address and form fields, because azica.gov blocked automated reading and they could not be confirmed.
+
+## Key links
+- Page: https://brianallengit.github.io/me-deben-mi-sueldo-az/
+- English view: https://brianallengit.github.io/me-deben-mi-sueldo-az/?lang=en
+
+## Sources
+- https://www.azleg.gov/ars/23/00350.htm
+- https://www.azleg.gov/ars/23/00353.htm
+- https://www.azleg.gov/ars/23/00355.htm
+- https://www.azleg.gov/ars/23/00356.htm
+- https://www.azleg.gov/ars/23/00364.htm
+- https://www.dol.gov/agencies/whd/contact/complaints-spanish
+- https://www.dol.gov/agencies/whd/contact/complaints/information-spanish
+- https://www.dol.gov/agencies/whd/contact/local-offices
+- https://www.azlawhelp.org/
