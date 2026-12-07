@@ -41,3 +41,9 @@ Unverified, needs a human read of azica.gov:
 - Whether the ICA claim is free, and any "do not pay anyone to file" warning.
 - Whether ICA protects people without papers (only DOL's own words are quoted).
 - Whether AZLawHelp's line answers in Spanish.
+
+## Industrial Commission facts, added from screenshots (2026-12-06)
+
+Brian uploaded screenshots of azica.gov pages (taken 2026-12-06): Labor Department, Labor - Wage Claims FAQ (Rev 05/2025), Unpaid Wage Claim Form instructions and the online form. Added to the page: Phoenix and Tucson addresses and phones, fax, email, P.O. Box, the form name, how to file, the form's rules (signed, copies, $12,000, 1 year, not confidential), and the FAQ steps (14 days). Not in any screenshot, so left out: whether filing is free, and a form number.
+
+Conflict to resolve before relying on any cap: the form page and A.R.S. 23-356 say $12,000, but a screenshot of 20 A.A.C. 5 (Supp. 26-3, R20-5-1006(A)(3)) says the Department dismisses a claim if wages owed exceed $5,000.00. The page keeps $12,000 (statute and the Commission's own form page). The old phone 602-542-4515 is not used.
