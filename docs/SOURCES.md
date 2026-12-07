@@ -1,4 +1,4 @@
-# Sources, read 2026-11-29
+# Sources, read 2026-11-29 and re-read 2026-12-06
 
 azica.gov (Industrial Commission of Arizona) sits behind a Cloudflare check. Plain curl, a browser-style fetch and a headless Brave run all got the "Just a moment" page (HTTP 403). It was not bypassed. So nothing on this page is stated from azica.gov, and its pages are linked but not quoted. All azleg.gov and dol.gov pages were read with a headless browser or curl and returned 200.
 
@@ -22,7 +22,7 @@ Other facts:
 | What to gather (name, company, manager, pay method, pay stubs, hours) | https://www.dol.gov/agencies/whd/contact/complaints/information-spanish | curl 200, list read |
 | Phoenix district office 230 N First Ave Suite 402, Phoenix AZ 85003-1725, 602-514-7100 | https://www.dol.gov/agencies/whd/contact/local-offices | curl 200, Arizona section found |
 | AZLawHelp 866-637-5341, "Free or reduced fee legal help might be available for those that qualify" | https://www.azlawhelp.org/ | curl 200, number and text found |
-| Sister site Know your rights | https://brianallengit.github.io/conoce-tus-derechos-az/ | curl 200 |
+| Sister site Know your rights | https://camino.earth/conoce-tus-derechos-az/ | curl 200 |
 
 Dropped on purpose:
 - Industrial Commission phone number, mailing address, form field-by-field glossary, "no pague a nadie" warning, "the claim is free": not confirmed on any page I could read.
@@ -31,3 +31,13 @@ Dropped on purpose:
 - Status and retaliation for ICA claims: nothing read from ICA. Only the statute (minimum wage article) and DOL's own words are quoted.
 
 Our own words, labeled "en palabras simples (nuestras)": the plain-language lines after each quote.
+
+## Re-check 2026-12-06
+Every azleg.gov quote, the DOL numbers (1-866-487-9243, 602-514-7100, 230 N First Ave Suite 402), the DOL "gratis y confidenciales" sentence (on the information-spanish page), the gather list and AZLawHelp's number and sentence were fetched again with curl (all HTTP 200) and matched the page text. A.R.S. 23-356 still says $12,000 and one year. azica.gov (page and the 2025 Labor Presentation PDF) still returned 403 to curl and WebFetch.
+
+Unverified, needs a human read of azica.gov:
+- Industrial Commission Labor Department phone and mailing address (conflicting numbers in search snippets).
+- Name and field-by-field content of the claim form (Labor 3303), so the brief's form glossary is NOT on the page.
+- Whether the ICA claim is free, and any "do not pay anyone to file" warning.
+- Whether ICA protects people without papers (only DOL's own words are quoted).
+- Whether AZLawHelp's line answers in Spanish.

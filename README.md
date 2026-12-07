@@ -2,7 +2,7 @@
 
 A free, ad-free, zero-tracking, Spanish-first page (Spanish and English). One job: you were not paid, so what do you gather, where do you file, and what does Arizona law say. Rules are quoted from azleg.gov and the U.S. Department of Labor; our own plain-word lines are labeled. No build step: plain HTML, CSS and one small JS file.
 
-Status: private draft. Planned address once shipped: https://brianallengit.github.io/me-deben-mi-sueldo-az/
+Status: private draft. Planned address once shipped: https://camino.earth/me-deben-mi-sueldo-az/
 
 Facts and how each was checked: [docs/SOURCES.md](docs/SOURCES.md). Spanish that needs a native read: [docs/NEEDS-NATIVE-READ.md](docs/NEEDS-NATIVE-READ.md). Check results: [docs/DEFINITION-OF-DONE.md](docs/DEFINITION-OF-DONE.md).
 

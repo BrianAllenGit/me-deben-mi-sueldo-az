@@ -1,6 +1,6 @@
 # Me deben mi sueldo · Arizona (I was not paid)
 
-> A free, ad-free, zero-tracking one-page guide in Spanish and English for workers in Arizona who were not paid. It lists what to gather before filing (from the U.S. Department of Labor), where to file (Arizona Industrial Commission Labor Department, and the federal Wage and Hour Division), what Arizona statutes say about the wage claim cap and deadline, when wages are due, and free legal help. It is general information, not legal advice. Checked on 2026-11-29.
+> A free, ad-free, zero-tracking one-page guide in Spanish and English for workers in Arizona who were not paid. It lists what to gather before filing (from the U.S. Department of Labor), where to file (Arizona Industrial Commission Labor Department, and the federal Wage and Hour Division), what Arizona statutes say about the wage claim cap and deadline, when wages are due, and free legal help. It is general information, not legal advice. Checked on 2026-12-06.
 
 ## What it is
 - A.R.S. 23-356: a written wage claim with the Industrial Commission labor department, if unpaid wages do not exceed $12,000 and the claim is filed within one year of accrual (quoted from azleg.gov).
@@ -12,8 +12,8 @@
 - Not on the page on purpose: the Industrial Commission phone number, address and form fields, because azica.gov blocked automated reading and they could not be confirmed.
 
 ## Key links
-- Page: https://brianallengit.github.io/me-deben-mi-sueldo-az/
-- English view: https://brianallengit.github.io/me-deben-mi-sueldo-az/?lang=en
+- Page: https://camino.earth/me-deben-mi-sueldo-az/
+- English view: https://camino.earth/me-deben-mi-sueldo-az/?lang=en
 
 ## Sources
 - https://www.azleg.gov/ars/23/00350.htm

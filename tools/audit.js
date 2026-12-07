@@ -18,7 +18,7 @@ const server = http.createServer((req, res) => {
   const log = s => { console.log(s); report.push(s); };
   for (const lang of ['es', 'en']) {
     const url = base + (lang === 'en' ? '?lang=en' : '');
-    for (const [w, h] of [[390, 844], [1280, 800]]) {
+    for (const [w, h] of [[375, 812], [1280, 800]]) {
       const ctx = await browser.newContext({ viewport: { width: w, height: h } });
       const page = await ctx.newPage(); const errs = [];
       page.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
@@ -35,9 +35,9 @@ const server = http.createServer((req, res) => {
       await page.screenshot({ path: `${OUT}/${lang}-${w}-full.png`, fullPage: true });
       await ctx.close();
     }
-    for (const w of [320, 390, 768]) {
+    for (const w of [320, 375, 768]) {
       const ctx = await browser.newContext({ viewport: { width: w, height: 800 } });
-      const page = await ctx.newPage(); await page.goto(url, { waitUntil: 'load' });
+      const page = await ctx.newPage(); await page.goto(url, { waitUntil: 'load' }); await page.screenshot({ path: `${OUT}/${lang}-${w}.png` });
       const r = await page.evaluate(() => {
         const vw = document.documentElement.clientWidth; const bad = [];
         for (const el of document.querySelectorAll('body *')) {
